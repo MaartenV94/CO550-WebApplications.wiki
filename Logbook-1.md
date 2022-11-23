@@ -9,10 +9,15 @@
 6. What is an Issue
 
 1 - Git is a free open-source distributed version control system that tracks changes in the source code to help all developers to work on projects together.
+
 2 - Commit takes a snapshot of the code during a particular time and is used to save changes to the local repository. Push is a command used to upload local repository content to a remote repository. Pull is used to fetch and download content from a remote repository and is also immediately updated in the local repository to match the content. 
+
 3 - Clone is a command that is used to make a copy of a specific repository or branch at another location.
+
 4 - Branching uses different versions of the same repository known as branches, which can be serve as independent lies of development.
+
 5 - Pull requests allows one person to tell others the changes that they have pushed to a branch in a repository.
+
 6 - An Issue is used to track their work on the repository. 
 
 
