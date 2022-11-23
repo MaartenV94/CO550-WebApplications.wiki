@@ -9,7 +9,7 @@ is entered.
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+*[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.29.png]*
 
 
 ## Task 2 (4 marks)
