@@ -20,9 +20,11 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+[[https://github.com/MaartenV94/CO550-WebApplications]]
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.10.png]]
+
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.14.51.png]]
 
 ## Question 3 (2 markS)
 
