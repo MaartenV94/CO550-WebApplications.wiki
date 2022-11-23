@@ -16,8 +16,14 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Logbook3%20-%20screenshot%201.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Logbook%203%20screenshot%202.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Logbook%203%20screenshot%203.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Logbook%203%20screenshot%204.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Logbook%203%20screenshot%205.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Logbook%203%20screenshot%206.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Logbook%203%20screenshot%207.png]]
  
 ## Task 2 MVC Movies (8 Marks)
 
