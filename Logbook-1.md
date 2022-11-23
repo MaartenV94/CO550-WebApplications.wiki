@@ -8,12 +8,12 @@
 5. What is a pull request
 6. What is an Issue
 
-1.Git is a free open-source distributed version control system that tracks changes in the source code to help all developers to work on projects together.
-2.Commit takes a snapshot of the code during a particular time and is used to save changes to the local repository. Push is a command used to upload local repository content to a remote repository. Pull is used to fetch and download content from a remote repository and is also immediately updated in the local repository to match the content. 
-3.Clone is a command that is used to make a copy of a specific repository or branch at another location.
-4.Branching uses different versions of the same repository known as branches, which can be serve as independent lies of development.
-5.Pull requests allows one person to tell others the changes that they have pushed to a branch in a repository.
-6.An Issue is used to track their work on the repository. 
+1 - Git is a free open-source distributed version control system that tracks changes in the source code to help all developers to work on projects together.
+2 - Commit takes a snapshot of the code during a particular time and is used to save changes to the local repository. Push is a command used to upload local repository content to a remote repository. Pull is used to fetch and download content from a remote repository and is also immediately updated in the local repository to match the content. 
+3 - Clone is a command that is used to make a copy of a specific repository or branch at another location.
+4 - Branching uses different versions of the same repository known as branches, which can be serve as independent lies of development.
+5 - Pull requests allows one person to tell others the changes that they have pushed to a branch in a repository.
+6 - An Issue is used to track their work on the repository. 
 
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
@@ -47,10 +47,10 @@ The question mark means that the attribute is a nullable value, meaning that spe
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
-1.MVC is a design pattern that specifies that an application consists of a data model, presentation information and control information. Model - The model code reflects real world things and can hold raw data or define essential components of your app. View - View code is made up up of all functions that directly interact with the user. Controller - The controller code acts as a connection between the model and the view, receiving user input and deciding what to do with it.
+1 - MVC is a design pattern that specifies that an application consists of a data model, presentation information and control information. Model - The model code reflects real world things and can hold raw data or define essential components of your app. View - View code is made up up of all functions that directly interact with the user. Controller - The controller code acts as a connection between the model and the view, receiving user input and deciding what to do with it.
 
-2.Razor is a markup syntax that lets users embed server-based code into webpages, the razor syntax consists of Razor markup, C# and HTML. Razor supports C# and uses the @ symbol to transition from HTML to C#. Razor also evaluates C# expressions and renders them in the HTML output. 
+2 - Razor is a markup syntax that lets users embed server-based code into webpages, the razor syntax consists of Razor markup, C# and HTML. Razor supports C# and uses the @ symbol to transition from HTML to C#. Razor also evaluates C# expressions and renders them in the HTML output. 
 
-3.The MVVM (Model, View, ViewModel) pattern is applied to applications where the presentation and model share the same layer. One of the main features of MVVM is that the view is updated automatically to reflect changes to the underlying model.
+3 - The MVVM (Model, View, ViewModel) pattern is applied to applications where the presentation and model share the same layer. One of the main features of MVVM is that the view is updated automatically to reflect changes to the underlying model.
 
-4.Dependency injection is a design pattern in which an object or function receives other object or functions that it depends on.
+4 - Dependency injection is a design pattern in which an object or function receives other object or functions that it depends on.
