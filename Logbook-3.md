@@ -66,7 +66,14 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [[https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/ContosoUniversityRazor]]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20task%203%20s1.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20Task%203%20s2.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20Task%203%20s3.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%20Task%203%20s4.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%20Task%203%20s5.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%20Task%203%20s6.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%20Task%203%20s7.png]]
 
 ## Task 4 MVC Contoso (10 marks)
 
