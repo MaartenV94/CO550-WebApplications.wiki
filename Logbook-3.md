@@ -15,7 +15,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[(https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/RazorPagesMovies)]
+[[https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/RazorPagesMovies]]
 
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Logbook3%20-%20screenshot%201.png]]
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Logbook%203%20screenshot%202.png]]
