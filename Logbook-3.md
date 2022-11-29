@@ -96,6 +96,7 @@ Screenshot your code and working UI where appropriate
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%20Task%204%20s1.png]]
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%20Task%204%20s2.png]]
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%20Task%204%20s3.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Screenshot%202022-11-29%20at%2009.51.33.png]]
 
 ## Question 5 (1 mark)
 
