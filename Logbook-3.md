@@ -92,7 +92,10 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [[https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/ContosoMVC]]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%20Task%204%20s1.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%20Task%204%20s2.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%20Task%204%20s3.png]]
 
 ## Question 5 (1 mark)
 
