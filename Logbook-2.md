@@ -13,7 +13,7 @@ is entered.
 
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.56.png]]
 
-[[]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.33.png]]
 
 
 ## Task 2 (4 marks)
