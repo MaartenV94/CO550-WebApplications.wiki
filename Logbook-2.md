@@ -7,7 +7,7 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-[[https://github.com/MaartenV94/CO550-WebApplications]]    
+[[https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/RazorCurrencyConverter]]    
 
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.29.png]]
 
@@ -20,7 +20,7 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-[[https://github.com/MaartenV94/CO550-WebApplications]]
+[[https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/RazorCurrencyConverter]]
 
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.10.png]]
 
