@@ -90,13 +90,13 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+The Entity Framework approach helps developers in many ways, but mainly it helps saves development time by adding auto generated code and database mapping.
 
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
-- Database First
-- Model First
+- Database First - This allows the developer to reuse/ reverse a model from an already existing database.
+- Model First - This concept allows developers to create a new model using the Entity Framework designer and then later 
 - Code First
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
