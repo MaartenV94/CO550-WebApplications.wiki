@@ -95,9 +95,9 @@ The Entity Framework approach helps developers in many ways, but mainly it helps
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
-- Database First - This allows the developer to reuse/ reverse a model from an already existing database.
-- Model First - This concept allows developers to create a new model using the Entity Framework designer and then later 
-- Code First
+- Database First: This allows the developer to reuse/ reverse a model from an already existing database.
+- Model First: This concept allows developers to create a new model using the Entity Framework designer and then generate a database schema in a .edmx file.
+- Code First: This involves focusing on application domain and begins to create classes for domain entity rather than design the database first and create classes matching database design later.
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
