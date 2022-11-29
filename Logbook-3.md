@@ -40,13 +40,13 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%201.png]]
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%202.png]]
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%203.png]]
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%204.png]]
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%205.png]]
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/LB%203%20Task%202%20screenshot%209.png]]
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/LB%203%20Task%202%20screenshot%2010.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%201.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%202.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%203.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%204.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%205.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20Task%202%20screenshot%209.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20Task%202%20screenshot%2010.png]]
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
