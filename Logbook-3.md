@@ -39,7 +39,8 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[[https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/MovieMCV]]
+
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%201.png]]
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%202.png]]
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB%203%20task%202%20screenshot%203.png]]
@@ -64,7 +65,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[[https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/ContosoUniversityRazor]]
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
 ## Task 4 MVC Contoso (10 marks)
@@ -83,7 +84,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[[https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/ContosoMVC]]
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
 ## Question 5 (1 mark)
