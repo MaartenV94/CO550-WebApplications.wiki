@@ -9,11 +9,11 @@ is entered.
 
 [[https://github.com/MaartenV94/CO550-WebApplications]]    
 
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.29.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.29.png]]
 
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.56.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.56.png]]
 
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.33.png]]
+[[]]
 
 
 ## Task 2 (4 marks)
@@ -22,9 +22,9 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 [[https://github.com/MaartenV94/CO550-WebApplications]]
 
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.10.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.15.10.png]]
 
-[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.14.51.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Screenshot%202022-10-19%20at%2009.14.51.png]]
 
 ## Question 3 (2 markS)
 
