@@ -101,10 +101,9 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
-
 ## Question 7 (2 mark): 
 
-Which of the approaches are we using in the ASP.NET tutorials?
+Which of the approaches are we using in the ASP.NET tutorials (from Task 1)?
 
-[INSERT ANSWER HERE]
+The Razor Pages tutorial involves the use of Model First as the Models were created first, which in turn helped generate a database schema.
+
