@@ -35,9 +35,22 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] 
+[INSERT LINKT TO YOUR CODE REPOSITORY HERE]
+ 
 Sorting by Enrolment date.
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB4%204.png]]
+
+Sorting by Last name.
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB4%205.png]]
+
+Filtering by name.
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB4%206.png]]
+
+Student Statistics.
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB4%208.png]]
+
+Creating a new student.
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB4%207.png]]
 
 ## Task 5 (20 marks) – Tutorial Work
 
