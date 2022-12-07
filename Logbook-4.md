@@ -13,7 +13,7 @@ Scaffolding is a code generation framework for ASP.NET web applications. It is u
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] 
+[https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/ContosoUniversityRazor/ContosoUniversityRazor] 
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB4%201.png]]
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB4%202.png]]
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB4%203.png]]
