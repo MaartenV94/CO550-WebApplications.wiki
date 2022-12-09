@@ -12,14 +12,6 @@ Create a new Blazor Server project and add the following features.
 
 You may use Products the same as those used in your team project.
 
-
-
-
-
-
-7. A Shopping Item Razor Component
-8. Increase/Decrease the quantities of a Shopping Cart Item
-
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE] 
 1. A Product Model
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%201.png]]
@@ -40,15 +32,19 @@ You may use Products the same as those used in your team project.
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%206.png]]
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%207.png]]
 
+7. A Shopping Item Razor Component
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%208.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%209.png]]
 
-[[]]
-
-
-[[]]
-
-
-[[]]
+8. Increase/Decrease the quantities of a Shopping Cart Item
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%20updated%202.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%20updated%203.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%20updated%204.png]]
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%20updated%205.png]]
 
 The products listed must be unique to yourself
 1. Product List Screen Shot
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%20updated%201.png]]
+
 2. Shopping Cart Screen Shot
+[[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%20updated%204.png]]
