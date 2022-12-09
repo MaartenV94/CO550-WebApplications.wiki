@@ -12,8 +12,7 @@ Create a new Blazor Server project and add the following features.
 
 You may use Products the same as those used in your team project.
 
-1. A Product Model
-2. A Product Service
+
 3. A Product List Razor Component
 4. A Product View Razor Component
 5. A Shopping Cart Service
@@ -22,15 +21,34 @@ You may use Products the same as those used in your team project.
 8. Increase/Decrease the quantities of a Shopping Cart Item
 
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE] 
+1. A Product Model
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%201.png]]
+
+2. A Product Service
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%202.png]]
+
+
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%203.png]]
+
+
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%204.png]]
+
+
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%205.png]]
+
+
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%206.png]]
+
+
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%207.png]]
+
+
 [[]]
+
+
 [[]]
+
+
 [[]]
 
 The products listed must be unique to yourself
