@@ -1,10 +1,10 @@
 # Maarten Vanderbeeken
 
-## # Student ID:21424839
+## Student ID:21424839
 
-## # Course: BSc (Hons) Computing and Web Development
+## Course: BSc (Hons) Computing and Web Development
 
-## # Module: CO453
+## Module: CO453
 
 1. [Logbook 1](https://github.com/MaartenV94/CO550-WebApplications/wiki/Logbook-1)
 2. [Logbook 2](https://github.com/MaartenV94/CO550-WebApplications/wiki/Logbook-2)
