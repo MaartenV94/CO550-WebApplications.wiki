@@ -7,7 +7,6 @@
 # Module: CO453
 
 1.[Logbook 1](https://github.com/MaartenV94/CO550-WebApplications/wiki/Logbook-1)
-
 2.[Logbook 2](https://github.com/MaartenV94/CO550-WebApplications/wiki/Logbook-2)
 
 3.[Logbook 3](https://github.com/MaartenV94/CO550-WebApplications/wiki/Logbook-3)
