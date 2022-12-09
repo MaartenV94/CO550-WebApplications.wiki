@@ -12,7 +12,8 @@ Create a new Blazor Server project and add the following features.
 
 You may use Products the same as those used in your team project.
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] 
+[[https://github.com/MaartenV94/CO550-WebApplications/tree/main/RazorCurrencyConverter/BlazerApplication]] 
+
 1. A Product Model
 [[https://github.com/MaartenV94/CO550-WebApplications/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/LB5%201.png]]
 
